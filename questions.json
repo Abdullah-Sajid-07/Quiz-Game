@@ -1,0 +1,64 @@
+{
+  "questions": [
+    {
+      "question": "What does CPU stand for?",
+      "options": ["Central Process Unit", "Central Processing Unit", "Computer Personal Unit", "Central Processor Utility"],
+      "answer": 1
+    },
+    {
+      "question": "Which keyword is used to define a function in Python?",
+      "options": ["func", "def", "function", "lambda"],
+      "answer": 1
+    },
+    {
+      "question": "What is the result of 2 ** 3 in Python?",
+      "options": ["6", "8", "9", "5"],
+      "answer": 1
+    },
+    {
+      "question": "Which of these Python data types is immutable?",
+      "options": ["List", "Dictionary", "Tuple", "Set"],
+      "answer": 2
+    },
+    {
+      "question": "What does OOP stand for?",
+      "options": ["Object-Oriented Programming", "Open Operating Protocol", "Order of Operations", "Object Operation Process"],
+      "answer": 0
+    },
+    {
+      "question": "Which of these is NOT a built-in Python data type?",
+      "options": ["int", "float", "character", "list"],
+      "answer": 2
+    },
+    {
+      "question": "What is the correct file extension for Python files?",
+      "options": [".py", ".pt", ".pyt", ".python"],
+      "answer": 0
+    },
+    {
+      "question": "Which loop is typically used when the number of iterations is known in advance?",
+      "options": ["while loop", "do-while loop", "for loop", "infinite loop"],
+      "answer": 2
+    },
+    {
+      "question": "What symbol starts a single-line comment in Python?",
+      "options": ["//", "#", "--", "/*"],
+      "answer": 1
+    },
+    {
+      "question": "Which built-in function returns the number of items in a list?",
+      "options": ["size()", "count()", "length()", "len()"],
+      "answer": 3
+    },
+    {
+      "question": "What does IDE stand for?",
+      "options": ["Integrated Development Environment", "Internal Data Exchange", "Interactive Design Engine", "Installed Development Executable"],
+      "answer": 0
+    },
+    {
+      "question": "In Boolean logic, what does an OR operation return when both inputs are False?",
+      "options": ["True", "False", "1", "Error"],
+      "answer": 1
+    }
+  ]
+}
